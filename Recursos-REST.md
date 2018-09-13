@@ -8,7 +8,7 @@
 |Listar Clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
 |Crear Clínica|POST|http[s]://url_servidor:[puerto]/clinics/|
 |Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|
-|Gestor de calendario|X||
+|Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id/|
 |Referencia a enlaces Externos|X||
 |Calificación del servicio|X||
 |Foro|X||
