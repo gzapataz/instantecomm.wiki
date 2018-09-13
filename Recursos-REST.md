@@ -11,6 +11,6 @@
 |Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id|
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
 |Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|
-|Foro|Buscar profesional por email|http[s]://url_servidor:[puerto]/professionals/:email|
+|Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/:email|
 |Servicios externos de ofertas|X||
 |Ofertas por notificaciones|X||
