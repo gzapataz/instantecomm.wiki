@@ -5,8 +5,8 @@
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/|
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|
 |Buscar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/:email|
-|Comercio electrónico|X||
-|Gestor de contenido|X|X|
+|Listar Clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
+|Crear Clínica|POST|http[s]://url_servidor:[puerto]/clinics/|
 |Sistema de noticias|X||
 |Gestor de calendario|X||
 |Referencia a enlaces Externos|X||
