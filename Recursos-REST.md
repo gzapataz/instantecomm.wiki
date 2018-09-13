@@ -1,7 +1,7 @@
-| HTTP method | API | URL |
+| Recurso | HTTP method | URL |
 | ------------- |:-------------:|:-------------:|
-|Clientes|X|X|
-|Galería virtual|X|X|
+|Listar personas|GET|http://ip_servidor:puerto/persons/|
+|Crear persona|X|X|
 |Búsqueda de ofertas|X|X|
 |Chat|X|X|X|
 |Correo electrónico|X|X|
