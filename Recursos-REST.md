@@ -5,8 +5,8 @@
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/|
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|
 |Buscar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/:email|
-|Listar Clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
-|Crear Clínica|POST|http[s]://url_servidor:[puerto]/clinics/|
+|Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
+|Crear clínica|POST|http[s]://url_servidor:[puerto]/clinics/|
 |Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|
 |Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id|
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
@@ -15,3 +15,5 @@
 |Listar servicios|GET|http[s]://url_servidor:[puerto]/services/|
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
 |Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
+|Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/|
+|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|
