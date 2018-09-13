@@ -3,4 +3,7 @@
 - [[Home]]
 
 ## Integrantes
-
+- [[Gabriel Jaime Zapata Zapata]]
+- [[José Manuel Ballesteros Ospina]]
+- [[Taidy Johana Marrugo Simancas]]
+- [[Diego Hernando Mahecha Vargas]]
