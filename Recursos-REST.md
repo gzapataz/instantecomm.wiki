@@ -14,3 +14,4 @@
 |Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/:email|
 |Listar servicios|GET|http[s]://url_servidor:[puerto]/services/|
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
+|Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
