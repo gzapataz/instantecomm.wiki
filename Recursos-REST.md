@@ -17,3 +17,4 @@
 |Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
 |Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/|
 |Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|
+|Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id|
