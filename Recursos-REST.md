@@ -12,5 +12,5 @@
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
 |Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|
 |Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/:email|
-|Servicios externos de ofertas|X||
-|Ofertas por notificaciones|X||
+|Listar servicios|GET|http[s]://url_servidor:[puerto]/services/|
+|Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
