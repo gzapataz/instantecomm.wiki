@@ -1,1 +1,1 @@
-### [[Objetivos y Estrategia de Pruebas]]
+### [[Recursos REST]]
