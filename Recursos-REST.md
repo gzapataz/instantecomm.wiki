@@ -4,7 +4,7 @@
 |Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/|
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|
-|Buscar Cliente por email|X|http[s]://url_servidor:[puerto]/clients/:email|
+|Buscar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/:email|
 |Comercio electrónico|X||
 |Gestor de contenido|X|X|
 |Sistema de noticias|X||
