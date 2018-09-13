@@ -7,7 +7,7 @@
 |Buscar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/:email|
 |Listar Clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
 |Crear Clínica|POST|http[s]://url_servidor:[puerto]/clinics/|
-|Sistema de noticias|X||
+|Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|
 |Gestor de calendario|X||
 |Referencia a enlaces Externos|X||
 |Calificación del servicio|X||
