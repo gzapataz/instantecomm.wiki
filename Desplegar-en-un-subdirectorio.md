@@ -14,4 +14,8 @@ heroku buildpacks:add heroku/nodejs or whatever buildpack you need for your appl
  ``` JavaScript
 heroku config:set PROJECT_PATH=/backend 
 ```
-5. Deploy your project to Heroku.
+5. Agregar el contenido de archivos al índice.
+ ``` JavaScript
+git add .
+```
+6. 
