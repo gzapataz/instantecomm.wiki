@@ -9,5 +9,7 @@
 - [[Diego Hernando Mahecha Vargas]]
 
 ## REST
-
 - [[Recursos REST]]
+
+## HEROKU
+- Desplegar en un subdirectorio
