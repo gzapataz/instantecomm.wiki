@@ -18,4 +18,7 @@ heroku config:set PROJECT_PATH=/backend
  ``` JavaScript
 git add .
 ```
-6. 
+6. Guardar sus cambios en el repositorio local.
+``` JavaScript
+git commit -m 'ajuste conexión'
+```
