@@ -12,4 +12,4 @@
 - [[Recursos REST]]
 
 ## HEROKU
-- [[Desplegar en un subdirectorio con NodeJS]]
+- [[Desplegar en un subdirectorio]]
