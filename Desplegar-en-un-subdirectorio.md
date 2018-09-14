@@ -20,5 +20,5 @@ git add .
 ```
 6. Guardar sus cambios en el repositorio local.
 ``` JavaScript
-git commit -m 'ajuste conexión'
+git commit -m 'Primer commit'
 ```
