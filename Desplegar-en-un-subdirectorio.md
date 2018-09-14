@@ -1,5 +1,9 @@
+1.Escoger la app de heroku donde se desea desplegar 
+``` JavaScript
+heroku access -a ecommercealinstante
+```
 1. Ejecutar si es necesario:
- ``` JavaScript
+``` JavaScript
 heroku buildpacks:clear 
 ```
 2. Asociar el buildpack para soportar el despliegue en un subdirectorio en heroku:
