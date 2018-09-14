@@ -12,7 +12,7 @@ heroku buildpacks:set https://github.com/timanovsky/subdir-heroku-buildpack
 ```
 4. Asociar otros buildpacks como el necesario para ejecutar nodeJS para heroku:
  ``` JavaScript
-heroku buildpacks:add heroku/nodejs or whatever buildpack you need for your application
+heroku buildpacks:add heroku/nodejs
 ```
 5. Configurar la variable de entorno, que indica el directorio raíz del proyecto
  ``` JavaScript
