@@ -22,3 +22,7 @@ git add .
 ``` JavaScript
 git commit -m 'Primer commit'
 ```
+7. Desplegar aplicación en heroku
+``` JavaScript
+git push heroku master
+```
