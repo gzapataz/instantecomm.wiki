@@ -16,4 +16,4 @@
 
 ## MONGODB
 
-- [[Desplegar en un subdirectorio]]
+- [[Objetos de tipo ObjectId]]
