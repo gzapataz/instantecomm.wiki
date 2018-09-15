@@ -1,7 +1,7 @@
 | Recurso | HTTP method | URL |Parametros Entrada|
 | ------------- |:-------------:|:-------------:|-------------|
 |Listar personas|GET|http[s]://url_servidor:[puerto]/persons/||
-|Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|{ "_id":"ASSS44455vc","initialDate": "2018-09-12T05:00:00.000Z","finalDate": "2018-09-12T06:00:00.000Z","durationTime": 1,"status": "Agendada","client": "5b986a57843030601ca3db1a","professional": "5b986c2e6775906044a08d5e","service": "5b95e37e5837d923570f4ed9","title": "Cita Nueva"}|
+|Crear persona|POST|http[s]://url_servidor:[puerto]/persons/||
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/|
 |Listar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/?email=[email]|
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|
@@ -18,7 +18,7 @@
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
 |Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
 |Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/|
-|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|
+|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"ASSS44455vc","initialDate": "2018-09-12T05:00:00.000Z","finalDate": "2018-09-12T06:00:00.000Z","durationTime": 1,"status": "Agendada","client": "5b986a57843030601ca3db1a","professional": "5b986c2e6775906044a08d5e","service": "5b95e37e5837d923570f4ed9","title": "Cita Nueva"}|
 |Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id|
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/|
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|
