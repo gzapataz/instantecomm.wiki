@@ -5,22 +5,22 @@
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/||
 |Listar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/?email=[email]||
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|{"personName": {"firstName": "[cadena de texto]","lastName": "[cadena de texto]"},"idType": "[valor del enum de tipo IdType]","gender": "[valor del enum de tipo gender]","email": "[cadena de texto]","phone": [cadena de texto],"mobile": [cadena de texto],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","identification" : "[cadena de texto]", "status" : "[valor del enum de tipo ActivationState]"}|
-|Buscar cliente por _id|GET|http[s]://url_servidor:[puerto]/clients/:_id|
-|Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
-|Crear clínica|POST|http[s]://url_servidor:[puerto]/clinics/|{"clinicName": "[cadena de texto con nombre de la clínica]","clinicPhone": [cadena de texto con teléfono de la clínica],"clinicAddress": "[cadena de texto con dirección de la clínica]","clinicBanner": "url de la imagen banner de la clínica"}|
+|Buscar cliente por _id|GET|http[s]://url_servidor:[puerto]/clients/:_id||
+|Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/||
+|Crear clínica|POST|http[s]://url_servidor:[puerto]/clinics/|{"clinicName": "[cadena de texto con nombre de la clínica]","clinicPhone": [cadena de texto con teléfono de la clínica],"clinicAddress": "[cadena de texto con dirección de la clínica]","clinicBanner": "url de la imagen banner de la clínica"}||
 |Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|{"email": "Correo del profesional","_id": "UID de la clínica"}|
-|Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id|
-|Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
+|Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id||
+|Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/||
 |Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|{"personName": {"firstName": "[cadena de texto primer nombre]","lastName": "[cadena de texto apellido]"},"idType": "[valor del enum de tipo IdType]", "gender": "[valor del enum de tipo gender]","email": "[cadena de texto correo del profesional]","identification": "[cadena de texto con identificación]","phone": [cadena de texto teléfono del profesional],"mobile": [cadena de texto teléfono móvil del profesional],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","status" : "[valor del enum de tipo ActivationState]", "professionalSchedule": "[UID de la agenda del profesional]"}|
-|Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/?email=[email]|
-|Buscar profesional por _id|GET|http[s]://url_servidor:[puerto]/professionals/:_id|
-|Listar servicios|GET|http[s]://url_servidor:[puerto]/services/|
-|Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
-|Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
-|Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/|
+|Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/?email=[email]||
+|Buscar profesional por _id|GET|http[s]://url_servidor:[puerto]/professionals/:_id||
+|Listar servicios|GET|http[s]://url_servidor:[puerto]/services/||
+|Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|{"name": "[cadena de texto nombre del servicio]","averageTime" : [Entero positivo, duración de la cita],"description": "[Cadena de texto descripción del servicio]"}|
+|Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id||
+|Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/||
 |Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"[_id de la cita]","initialDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","finalDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","durationTime": [Número entero positivo fracción de 15 minutos],"status": "[Enum AppointmentStatus]","client": "[UUID único del cliente]","professional": "[UUID único del profesional]","service": "[UUID único del servicio]","title": "[Cadena de texto]"}|
-|Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id|
-|Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/|
+|Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id||
+|Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/||
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|
 |Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
 |Asociar cita a agenda|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|
