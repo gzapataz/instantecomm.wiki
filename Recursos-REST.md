@@ -18,7 +18,7 @@
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
 |Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
 |Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/|
-|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"[_id de la cita]","initialDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","finalDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","durationTime": [Número entero],"status": "[Enum AppointmentStatus]","client": "[UUID único del cliente]","professional": "[UUID único del profesional]","service": "[UUID único del servicio]","title": "[Cadena de texto]"}|
+|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"[_id de la cita]","initialDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","finalDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","durationTime": [Número entero positivo fracción de 15 minutos],"status": "[Enum AppointmentStatus]","client": "[UUID único del cliente]","professional": "[UUID único del profesional]","service": "[UUID único del servicio]","title": "[Cadena de texto]"}|
 |Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id|
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/|
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|
