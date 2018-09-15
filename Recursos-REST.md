@@ -1,9 +1,7 @@
 | Recurso | HTTP method | URL |Parametros Entrada|
 | ------------- |:-------------:|:-------------:|:-------------:|
 |Listar personas|GET|http[s]://url_servidor:[puerto]/persons/||
-|Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|{
-    "_id":"ASSS44455vc",
-    "initialDate": "2018-09-12T05:00:00.000Z",
+|Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|{ "_id":"ASSS44455vc","initialDate": "2018-09-12T05:00:00.000Z",
     "finalDate": "2018-09-12T06:00:00.000Z",
     "durationTime": 1,
     "status": "Agendada",
