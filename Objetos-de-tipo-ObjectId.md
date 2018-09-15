@@ -1,4 +1,4 @@
-La clase ObjectId es la clave primaria predeterminada para un documento MongoDB y generalmente se encuentra en el campo _id en un documento insertado.
+La clase ObjectId es la clave primaria predeterminada para un documento MongoDB y generalmente se encuentra en el campo _id en un documento creado.
 
 Ejemplo:
 
