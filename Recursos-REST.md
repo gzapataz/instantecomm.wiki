@@ -23,3 +23,4 @@
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/|
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|
 |Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
+|Buscar cita a agenda|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|
