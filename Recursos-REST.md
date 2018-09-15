@@ -12,7 +12,8 @@
 |Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id|
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
 |Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|
-|Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/:email|
+|Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/?email=[email]|
+|Buscar profesional por _id|GET|http[s]://url_servidor:[puerto]/professionals/:_id|
 |Listar servicios|GET|http[s]://url_servidor:[puerto]/services/|
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
 |Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
