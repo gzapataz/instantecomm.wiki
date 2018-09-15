@@ -7,7 +7,8 @@
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|{"personName": {"firstName": "[cadena de texto]","lastName": "[cadena de texto]"},"idType": "[valor del enum de tipo IdType]","gender": "[valor del enum de tipo gender]","email": "[cadena de texto]","phone": [cadena de texto],"mobile": [cadena de texto],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","identification" : "[cadena de texto]", "status" : "[valor del enum de tipo ActivationState]"}|
 |Buscar cliente por _id|GET|http[s]://url_servidor:[puerto]/clients/:_id|
 |Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
-|Crear clínica|POST|http[s]://url_servidor:[puerto]/clinics/|
+|Crear clínica|POST|http[s]://url_servidor:[puerto]/clinics/|{"clinicName": "[cadena de texto con nombre de la clínica]","clinicPhone": [cadena de texto con teléfono de la clínica],
+    "clinicAddress": "[cadena de texto con dirección de la clínica]","clinicBanner": "url de la imagen banner de la clínica"}|
 |Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|
 |Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id|
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
