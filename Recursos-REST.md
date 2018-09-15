@@ -8,7 +8,7 @@
 |Buscar cliente por _id|GET|http[s]://url_servidor:[puerto]/clients/:_id|
 |Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
 |Crear clínica|POST|http[s]://url_servidor:[puerto]/clinics/|{"clinicName": "[cadena de texto con nombre de la clínica]","clinicPhone": [cadena de texto con teléfono de la clínica],"clinicAddress": "[cadena de texto con dirección de la clínica]","clinicBanner": "url de la imagen banner de la clínica"}|
-|Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|
+|Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|{"email": "Correo del profesional","_id": "UID de la clínica"}|
 |Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id|
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/|
 |Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|{"personName": {"firstName": "[cadena de texto primer nombre]","lastName": "[cadena de texto apellido]"},"idType": "[valor del enum de tipo IdType]", "gender": "[valor del enum de tipo gender]","email": "[cadena de texto correo del profesional]","identification": "[cadena de texto con identificación]","phone": [cadena de texto teléfono del profesional],"mobile": [cadena de texto teléfono móvil del profesional],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","status" : "[valor del enum de tipo ActivationState]", "professionalSchedule": "[UID de la agenda del profesional]"}|
