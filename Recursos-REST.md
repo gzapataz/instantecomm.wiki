@@ -1,5 +1,5 @@
-| Recurso | HTTP method | URL |
-| ------------- |:-------------:|:-------------:|
+| Recurso | HTTP method | URL |Parametros Entrada|
+| ------------- |:-------------:|:-------------:|:-------------:|
 |Listar personas|GET|http[s]://url_servidor:[puerto]/persons/|
 |Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/|
