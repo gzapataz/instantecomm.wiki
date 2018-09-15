@@ -18,7 +18,7 @@
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|
 |Buscar servicio por _id|GET|http[s]://url_servidor:[puerto]/services/:_id|
 |Listar citas|GET|http[s]://url_servidor:[puerto]/appointments/|
-|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"ASSS44455vc","initialDate": "2018-09-12T05:00:00.000Z","finalDate": "2018-09-12T06:00:00.000Z","durationTime": 1,"status": "Agendada","client": "5b986a57843030601ca3db1a","professional": "5b986c2e6775906044a08d5e","service": "5b95e37e5837d923570f4ed9","title": "Cita Nueva"}|
+|Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"[_id de la cita]","initialDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","finalDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","durationTime": [Número entero],"status": "[Enum AppointmentStatus]","client": "[UUID único del cliente]","professional": "[UUID único del profesional]","service": "[UUID único del servicio]","title": "[Cadena de texto]"}|
 |Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id|
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/|
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|
