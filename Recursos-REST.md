@@ -21,6 +21,6 @@
 |Crear cita|POST|http[s]://url_servidor:[puerto]/appointments/|{ "_id":"[_id de la cita]","initialDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","finalDate": "[YYYY-MM-ddTHH:mm:ss.SSSZ]","durationTime": [Número entero positivo fracción de 15 minutos],"status": "[Enum AppointmentStatus]","client": "[UUID único del cliente]","professional": "[UUID único del profesional]","service": "[UUID único del servicio]","title": "[Cadena de texto]"}|
 |Buscar cita por _id|GET|http[s]://url_servidor:[puerto]/appointments/:_id||
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/||
-|Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|
+|Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|{}|
 |Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
 |Asociar cita a agenda|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|
