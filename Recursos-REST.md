@@ -3,7 +3,7 @@
 |Listar personas|GET|http[s]://url_servidor:[puerto]/persons/|
 |Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/|
-|Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/?email=[email]|
+|Listar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/?email=[email]|
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|
 |Buscar cliente por _id|GET|http[s]://url_servidor:[puerto]/clients/:_id|
 |Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/|
