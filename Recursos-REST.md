@@ -23,4 +23,4 @@
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/||
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|{}|
 |Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
-|Asociar cita a agenda|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|{"idAppointment": "[UID de la cita]","_id": "[UID de la agenda]"}|
+|Asociar cita a agenda|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|{"idAppointment": "[_ id de la cita]", "initialDate": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "fecha final": "[AAAA-MM-ddTHH: mm: ss. SSSZ] "," durationTime ": [Número entero positivo fracción de 15 minutos]," estado ":" [Enum AppointmentStatus] "," client ":" [UUID único del cliente] "," professional ":" [UUID único del profesional] "," servicio ":" [UUID único del servicio] "," título ":" [Cadena de texto] "}|
