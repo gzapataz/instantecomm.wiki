@@ -3,7 +3,7 @@
 |Listar personas|GET|http[s]://url_servidor:[puerto]/persons/||
 |Crear persona|POST|http[s]://url_servidor:[puerto]/persons/|{"personName": {"firstName": "[cadena de texto]","lastName": "[cadena de texto]"},"idType": "[valor del enum de tipo IdType]","gender": "[valor del enum de tipo gender]","email": "[cadena de texto]","phone": [cadena de texto],"mobile": [cadena de texto],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","identification" : "[cadena de texto]"}|
 |Listar clientes|GET|http[s]://url_servidor:[puerto]/clients/||
-|Listar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/?email=[email]||
+|buscar cliente por email|GET|http[s]://url_servidor:[puerto]/clients/?email=[email]||
 |Crear cliente|POST|http[s]://url_servidor:[puerto]/clients/|{"personName": {"firstName": "[cadena de texto]","lastName": "[cadena de texto]"},"idType": "[valor del enum de tipo IdType]","gender": "[valor del enum de tipo gender]","email": "[cadena de texto]","phone": [cadena de texto],"mobile": [cadena de texto],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","identification" : "[cadena de texto]", "status" : "[valor del enum de tipo ActivationState]"}|
 |Buscar cliente por _id|GET|http[s]://url_servidor:[puerto]/clients/:_id||
 |Listar clínicas|GET|http[s]://url_servidor:[puerto]/clinics/||
@@ -13,6 +13,7 @@
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/||
 |Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|{"personName": {"firstName": "[cadena de texto primer nombre]","lastName": "[cadena de texto apellido]"},"idType": "[valor del enum de tipo IdType]", "gender": "[valor del enum de tipo gender]","email": "[cadena de texto correo del profesional]","identification": "[cadena de texto con identificación]","phone": [cadena de texto teléfono del profesional],"mobile": [cadena de texto teléfono móvil del profesional],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","status" : "[valor del enum de tipo ActivationState]", "professionalSchedule": "[UID de la agenda del profesional]"}|
 |Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/?email=[email]||
+|Buscar profesional por uid|GET|http[s]://url_servidor:[puerto]/professionals/?uid=[uid]||
 |Buscar profesional por _id|GET|http[s]://url_servidor:[puerto]/professionals/:_id||
 |Listar servicios|GET|http[s]://url_servidor:[puerto]/services/||
 |Crear servicio|POST|http[s]://url_servidor:[puerto]/services/|{"name": "[cadena de texto nombre del servicio]","averageTime" : [Entero positivo, duración de la cita],"description": "[Cadena de texto descripción del servicio]"}|
