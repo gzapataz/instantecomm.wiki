@@ -25,4 +25,4 @@
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|{}|
 |Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
 |Asociar cita a agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|{"idAppointment": "[objeto de tipo ObjectId, identificador de la cita]","idSchedule": "[objeto de tipo ObjectId, identificador de la agenda]", "startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[AAAA-MM-ddTHH: mm: ss. SSSZ]","durationTime": [Número entero positivo fracción de 15 minutos],"status":"[Enum AppointmentStatus]","client":"[UUID único del cliente]"," professional ":"[UUID único del profesional]","service":"[UUID único del servicio]","title":"[Cadena de texto]"}|
-|Actualizar cita|PUT|http[s]://url_servidor:[puerto]/appointments/:_id|
+|Actualizar cita|PUT|http[s]://url_servidor:[puerto]/appointments/:_id/|{"startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "durationTime": [Número entero positivo fracción de 15 minutos], "status": "[Enum AppointmentStatus]", "title": "[Cadena de texto]", "service": "[UUID único del servicio]"}|
