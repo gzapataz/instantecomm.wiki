@@ -30,8 +30,8 @@
 
 ### Recursos Sprint 3
 
-| Recurso | HTTP method | URL |Parametros Entrada|
-| ------------- |:-------------:|-------------|-------------|
+| Recurso | HTTP method | URL |Parametros Entrada|Observaciones|
+| ------------- |:-------------:|-------------|-------------|:-------------:|
 |Actualizar cita|PUT|http[s]://url_servidor:[puerto]/appointments/:_id/|{"startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "durationTime": [Número entero positivo fracción de 15 minutos], "status": "[Enum AppointmentStatus]", "title": "[Cadena de texto]", "service": "[UUID único del servicio]"}|
 |Listar servicios de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/services||
 |Buscar agenda por uid del profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/appointments/?year=[YYYY]&month=[MM]&day=[dd]||
