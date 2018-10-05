@@ -34,3 +34,4 @@
 | ------------- |:-------------:|-------------|-------------|
 |Actualizar cita|PUT|http[s]://url_servidor:[puerto]/appointments/:_id/|{"startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "durationTime": [Número entero positivo fracción de 15 minutos], "status": "[Enum AppointmentStatus]", "title": "[Cadena de texto]", "service": "[UUID único del servicio]"}|
 |Listar servicios de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/services||
+|Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
