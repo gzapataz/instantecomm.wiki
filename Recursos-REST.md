@@ -36,3 +36,4 @@
 |Listar servicios de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/services||
 |Buscar agenda diaria, semanal, mensual o anual por uid del profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/appointments/?startTime=[fecha inicio]&endTime=[FechaFinal]||Se deben enviar como parámetros fecha inicial y fecha final|
 |Listar clientes de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/clients/||
+|Listar excepciones en la agenda de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/exceptions||
