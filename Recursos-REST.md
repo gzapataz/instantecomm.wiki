@@ -37,4 +37,4 @@
 |Buscar agenda diaria, semanal, mensual o anual por uid del profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/appointments/?startTime=[fecha inicio]&endTime=[FechaFinal]||Se deben enviar como parámetros fecha inicial y fecha final|
 |Listar clientes de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/clients/||
 |Listar excepciones en la agenda de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/exceptions||
-|Creación de un cliente y asociación a un profesional|POST|http[s]://url_servidor:[puerto]/professionals/:uid/clients/||
+|Creación de un cliente y asociación a un profesional|POST|http[s]://url_servidor:[puerto]/professionals/:uid/clients/|{"personName": {"firstName": "[Primer nombre]","lastName": "[Segundo nombre]"}, "idType": "[enum tipo de identificación]","identification": "[identificación]","gender": "F","email": "sarah@gmail.co","phone": "573223513582","mobile": "573223513582"}|
