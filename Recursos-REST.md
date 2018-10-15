@@ -33,6 +33,7 @@
 | Recurso | HTTP method | URL |Parametros Entrada|Observaciones|
 | ------------- |:-------------:|-------------|-------------|-------------|
 |Actualizar cita|PUT|http[s]://url_servidor:[puerto]/appointments/:_id/|{"startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "durationTime": [Número entero positivo fracción de 15 minutos], "status": "[Enum AppointmentStatus]", "title": "[Cadena de texto]", "service": "[UUID único del servicio]"}|
+|Actualizar cita de una agenda|PUT|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|{"_id": "[_id de la cita]", "startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "durationTime": [Número entero positivo fracción de 15 minutos], "status": "[Enum AppointmentStatus]", "title": "[Cadena de texto]", "service": "[UUID único del servicio]"}|
 |Listar servicios de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/services||
 |Buscar agenda diaria, semanal, mensual o anual por uid del profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/appointments/?startTime=[fecha inicio]&endTime=[FechaFinal]||Se deben enviar como parámetros fecha inicial y fecha final|
 |Listar clientes de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/clients/||
