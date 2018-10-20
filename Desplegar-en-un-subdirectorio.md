@@ -21,8 +21,10 @@ heroku buildpacks:add heroku/nodejs
 6. Configurar la variable de entorno, que indica el directorio raíz del proyecto
  ``` JavaScript
 heroku config:set PROJECT_PATH=/backend 
+
+heroku config:set PROJECT_PATH=/frontend/ecommCommerce
 ```
-7. Agregar el contenido de archivos al índice.
+7. Agregar el contenido de archivos al índice. (Pararse en el directorio raiz del proyecto GIT)
  ``` JavaScript
 git add .
 ```
@@ -33,4 +35,8 @@ git commit -m 'Primer commit'
 9. Desplegar aplicación en heroku
 ``` JavaScript
 git push heroku master
+para una rama diferente
+git push heroku develop:master
 ```
+
+
