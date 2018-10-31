@@ -13,7 +13,6 @@
 |Asociar profesional a clínica|POST|http[s]://url_servidor:[puerto]/clinics/professional/|{"email": "Correo del profesional","_id": "UID de la clínica"}|
 |Buscar clínica por _id|GET|http[s]://url_servidor:[puerto]/clinics/:_id||
 |Listar profesionales|GET|http[s]://url_servidor:[puerto]/professionals/||
-|Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|{"personName": {"firstName": "[cadena de texto primer nombre]","lastName": "[cadena de texto apellido]"},"idType": "[valor del enum de tipo IdType]", "gender": "[valor del enum de tipo gender]","email": "[cadena de texto correo del profesional]","identification": "[cadena de texto con identificación]","phone": [cadena de texto teléfono del profesional],"mobile": [cadena de texto teléfono móvil del profesional],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","status" : "[valor del enum de tipo ActivationState]", "professionalSchedule": "[UID de la agenda del profesional]"}|
 |Buscar profesional por email|GET|http[s]://url_servidor:[puerto]/professionals/?email=[email]||
 |Buscar profesional por uid|GET|http[s]://url_servidor:[puerto]/professionals/?uid=[uid]||
 |Buscar profesional por _id|GET|http[s]://url_servidor:[puerto]/professionals/:_id||
@@ -39,3 +38,9 @@
 |Listar clientes de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/clients/|
 |Listar excepciones en la agenda de un profesional|GET|http[s]://url_servidor:[puerto]/professionals/:uid/professionalsSchedule/exceptions|
 |Creación de un cliente y asociación a un profesional|POST|http[s]://url_servidor:[puerto]/professionals/:uid/clients/|{"personName": {"firstName": "[Primer nombre]","lastName": "[Segundo nombre]"}, "idType": "[enum tipo de identificación]","identification": "[identificación]","gender": "[Femenino ó Masculino]","email": "[Correo electrónico]","phone": "[telefono fijo]","mobile": "[Telefono celular]"}|
+
+### Recursos Sprint 4
+
+| Recurso | HTTP method | URL |Parametros Entrada|
+| ------------- |:-------------:|-------------|-------------|
+|Crear profesional|POST|http[s]://url_servidor:[puerto]/professionals/|{"personName": {"firstName": "[cadena de texto primer nombre]","lastName": "[cadena de texto apellido]"},"idType": "[valor del enum de tipo IdType]", "gender": "[valor del enum de tipo gender]","email": "[cadena de texto correo del profesional]","identification": "[cadena de texto con identificación]","phone": [cadena de texto teléfono del profesional],"mobile": [cadena de texto teléfono móvil del profesional],"birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","status" : "[valor del enum de tipo ActivationState]", "professionalSchedule": "[UID de la agenda del profesional]"}|
