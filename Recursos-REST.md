@@ -25,7 +25,7 @@
 |Listar todas las agendas de profesionales|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/||
 |Crear nueva agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/|{}|
 |Buscar agenda por _id|GET|http[s]://url_servidor:[puerto]/professionalsSchedule/:_id|
-|Asociar cita a agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|{"idAppointment": "[objeto de tipo ObjectId, identificador de la cita]","idSchedule": "[objeto de tipo ObjectId, identificador de la agenda]", "startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss. SSSZ]","durationTime": [Número entero positivo fracción de 15 minutos],"status":"[Enum AppointmentStatus]","client":"[UUID único del cliente]"," professional ":"[UUID único del profesional]","service":"[UUID único del servicio]","title":"[Cadena de texto]"}|
+|Asociar cita a agenda|POST|http[s]://url_servidor:[puerto]/professionalsSchedule/appointment/|{"_id": "[objeto de tipo ObjectId, identificador de la cita]","idSchedule": "[objeto de tipo ObjectId, identificador de la agenda]", "startTime": "[YYYY-MM-ddTHH: mm: ss.SSSZ]", "endTime": "[YYYY-MM-ddTHH: mm: ss. SSSZ]","durationTime": [Número entero positivo fracción de 15 minutos],"status":"[Enum AppointmentStatus]","client":"[UUID único del cliente]"," professional ":"[UUID único del profesional]","service":"[UUID único del servicio]","title":"[Cadena de texto]"}|
 
 ### Recursos Sprint 3
 
