@@ -48,6 +48,7 @@
 |Actualizar profesional|PUT|http[s]://url_servidor:[puerto]/professionals/|{"personName": {"firstName": "[cadena de texto primer nombre]","lastName": "[cadena de texto apellido]"},"idType": "[valor del enum de tipo IdType]","identification":"[cadena de texto con identificación]","gender": "[valor del enum de tipo gender]","birthdate" : "[YYYY-MM-ddTHH:mm:ss.SSSZ]","phone":  [cadena de texto teléfono móvil del profesional],"mobile": [cadena de texto teléfono móvil del profesional],"startHour": "[Hora inicio jornada]", "endHour": "[Hora fin jornada]","uid":"[Cadena clave única de autenticación]"}|
 |Actualización de un servicio asociado a un profesional|PUT|http[s]://url_servidor:[puerto]/professionals/:uid/services/|{"_id":"[Identificador único del servicio]" "name": "[Nombre del servicio]","averageTime" : [duración del procedimiento],"description": "[Descripción del servicio]","serviceValue": [Valor del procedimiento]}|
 |Actualización de un cliente asociado a un profesional|PUT|http[s]://url_servidor:[puerto]/professionals/:uid/clients/|{"_id":"[_id del cliente a actualizar]", "personName": {"firstName": "[Primer nombre]","lastName": "[Segundo nombre]"}, "idType": "[enum tipo de identificación]","identification": "[identificación]","gender": "[Femenino ó Masculino]", "phone": "[telefono fijo]","mobile": "[Telefono celular]"}|
-|Elimicación de un cliente y su información asociada|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid||
+|Eliminación de un cliente y su información asociada|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid||
+|Eliminación del servicio de un cliente|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid/services/|{"_id" : "[Identificador _id de un servicio]"}|
 
 
