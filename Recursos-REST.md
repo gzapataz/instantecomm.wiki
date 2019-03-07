@@ -49,7 +49,7 @@
 |Actualización de un servicio asociado a un profesional|PUT|http[s]://url_servidor:[puerto]/professionals/:uid/services/|{"_id":"[Identificador único del servicio]" "name": "[Nombre del servicio]","averageTime" : [duración del procedimiento],"description": "[Descripción del servicio]","serviceValue": [Valor del procedimiento]}|
 |Actualización de un cliente asociado a un profesional|PUT|http[s]://url_servidor:[puerto]/professionals/:uid/clients/|{"_id":"[_id del cliente a actualizar]", "personName": {"firstName": "[Primer nombre]","lastName": "[Segundo nombre]"}, "idType": "[enum tipo de identificación]","identification": "[identificación]","gender": "[Femenino ó Masculino]", "phone": "[telefono fijo]","mobile": "[Telefono celular]"}|
 |Eliminación de un cliente y su información asociada|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid||
-|Eliminación de un servicio de un profesional|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid/services/|{"_id" : "[Identificador _id de un servicio]"}|
-|Eliminación de un cliente de un profesional|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid/clients/|{"_id" : "[Identificador _id de un cliente]"}|
+|Eliminación de un servicio de un profesional dado su :_id|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid/services/|{"_id" : "[Identificador _id de un servicio]"}|
+|Eliminación de un cliente de un profesional dado su _id|DELETE|http[s]://url_servidor:[puerto]/professionals/:uid/clients/:_id||
 
 
